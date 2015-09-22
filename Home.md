@@ -1,10 +1,9 @@
 Welcome to the anchor_test wiki!
 
-* index
+# アンカーテストのページ
 
-# item1
-# item2
-# item3
+テスト用のページです。
 
-** small index
+** 
+
 
